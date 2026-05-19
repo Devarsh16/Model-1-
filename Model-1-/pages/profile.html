@@ -1,0 +1,25 @@
+<!-- PROFILE PAGE -->
+<div class="page" id="page-profile">
+  <div class="page-hero">
+    <h1>My <span>Profile</span></h1>
+    <div class="breadcrumb">Home <span>›</span> Profile</div>
+  </div>
+  <div class="main">
+    <div class="profile-layout">
+      <div class="profile-sidebar">
+        <div class="profile-avatar">
+          <div class="avatar-circle" id="profile-avatar-initials">AJ</div>
+          <div class="profile-name" id="profile-name-display">Alex Johnson</div>
+          <div class="profile-email" id="profile-email-display">alex@example.com</div>
+        </div>
+        <button class="profile-nav-btn active" onclick="setProfileTab(this,'info')">👤 Personal Info</button>
+        <button class="profile-nav-btn" onclick="setProfileTab(this,'orders')">📦 My Orders</button>
+        <button class="profile-nav-btn" onclick="setProfileTab(this,'wishlist')">❤️ Wishlist</button>
+        <button class="profile-nav-btn" onclick="setProfileTab(this,'address')">📍 Addresses</button>
+        <button class="profile-nav-btn" onclick="setProfileTab(this,'settings')">⚙️ Settings</button>
+        <button class="profile-nav-btn" onclick="handleLogout()" style="margin-top:1rem;color:var(--danger)">🚪 Sign Out</button>
+      </div>
+      <div class="profile-content" id="profile-tab-content"></div>
+    </div>
+  </div>
+</div>

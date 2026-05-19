@@ -1,0 +1,32 @@
+<!-- LOGIN PAGE -->
+<div class="page" id="page-login">
+  <div class="auth-page">
+    <div class="auth-card">
+      <div class="auth-logo">
+        <div class="logo">Shop<span>Vibe</span></div>
+        <p>Your premium shopping destination</p>
+      </div>
+      <h2>Welcome Back</h2>
+      <div class="auth-subtitle">Sign in to your account to continue</div>
+      <div class="social-auth">
+        <button class="social-btn" onclick="showToast('Google login coming soon!')">🌐 Google</button>
+        <button class="social-btn" onclick="showToast('Apple login coming soon!')">🍎 Apple</button>
+      </div>
+      <div class="auth-divider"><span>or continue with email</span></div>
+      <div class="form-group">
+        <label class="form-label">Email Address</label>
+        <input class="form-input" type="email" placeholder="you@example.com" id="login-email">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <button class="forgot-link" onclick="showToast('Password reset email sent!')">Forgot password?</button>
+        <input class="form-input" type="password" placeholder="••••••••" id="login-pass">
+      </div>
+      <div class="form-check">
+        <input type="checkbox" id="remember"> <label for="remember">Remember me for 30 days</label>
+      </div>
+      <button class="btn-primary" style="width:100%;justify-content:center;" onclick="handleLogin()">Sign In →</button>
+      <div class="auth-switch">Don't have an account? <button onclick="showPage('register')">Create one</button></div>
+    </div>
+  </div>
+</div>

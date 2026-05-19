@@ -1,0 +1,20 @@
+<!-- ORDER SUCCESS PAGE -->
+<div class="page" id="page-order-success">
+  <div class="main">
+    <div class="success-page">
+      <div class="success-icon">🎉</div>
+      <h1>Order Placed <span style="color:var(--accent)">Successfully!</span></h1>
+      <p>Thank you for your purchase! Your order has been confirmed and will be delivered within 3–5 business days.</p>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:1.5rem;display:inline-block;margin-bottom:2rem;min-width:300px;">
+        <div style="display:flex;justify-content:space-between;margin-bottom:0.75rem"><span style="color:var(--muted);font-size:0.85rem">Order ID</span><span style="color:var(--accent);font-weight:700" id="success-order-id">#SV29481</span></div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:0.75rem"><span style="color:var(--muted);font-size:0.85rem">Estimated Delivery</span><span style="font-weight:600">3–5 Business Days</span></div>
+        <div style="display:flex;justify-content:space-between"><span style="color:var(--muted);font-size:0.85rem">Status</span><span class="order-status status-processing">Processing</span></div>
+      </div>
+      <br>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <button class="btn-primary" onclick="showPage('orders')">Track Order →</button>
+        <button class="btn-outline" onclick="showPage('home')">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+</div>

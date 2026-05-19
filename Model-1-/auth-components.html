@@ -1,0 +1,58 @@
+<!-- AUTHENTICATION CARD COMPONENT -->
+<template id="auth-card-template">
+  <div class="auth-card">
+    <div class="auth-logo">
+      <div class="logo">Shop<span>Vibe</span></div>
+      <p>Your premium shopping destination</p>
+    </div>
+    <h2>Welcome</h2>
+    <div class="auth-subtitle">Sign in to your account to continue</div>
+    
+    <!-- Social Auth -->
+    <div class="social-auth">
+      <button class="social-btn" onclick="showToast('Google login coming soon!')">🌐 Google</button>
+      <button class="social-btn" onclick="showToast('Apple login coming soon!')">🍎 Apple</button>
+    </div>
+    
+    <div class="auth-divider"><span>or continue with email</span></div>
+    
+    <!-- Form Content Will Be Injected Here -->
+    <div class="auth-form-content"></div>
+  </div>
+</template>
+
+<!-- LOGIN FORM -->
+<template id="login-form-template">
+  <div class="form-group">
+    <label class="form-label">Email Address</label>
+    <input class="form-input" type="email" placeholder="you@example.com" id="login-email">
+  </div>
+  <div class="form-group">
+    <label class="form-label">Password</label>
+    <button class="forgot-link" onclick="showToast('Password reset email sent!')">Forgot password?</button>
+    <input class="form-input" type="password" placeholder="••••••••" id="login-pass">
+  </div>
+  <div class="form-check">
+    <input type="checkbox" id="remember"> 
+    <label for="remember">Remember me for 30 days</label>
+  </div>
+  <button class="btn-primary" style="width:100%;justify-content:center;" onclick="handleLogin()">Sign In →</button>
+  <div class="auth-switch">Don't have an account? <button onclick="showPage('register')">Create one</button></div>
+</template>
+
+<!-- REGISTER FORM -->
+<template id="register-form-template">
+  <div class="form-row">
+    <div class="form-group"><label class="form-label">First Name</label><input class="form-input" type="text" placeholder="John" id="reg-fname"></div>
+    <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" type="text" placeholder="Doe" id="reg-lname"></div>
+  </div>
+  <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="you@example.com" id="reg-email"></div>
+  <div class="form-group"><label class="form-label">Phone Number</label><input class="form-input" type="tel" placeholder="+91 9999999999" id="reg-phone"></div>
+  <div class="form-group"><label class="form-label">Password</label><input class="form-input" type="password" placeholder="Min 8 characters" id="reg-pass"></div>
+  <div class="form-check">
+    <input type="checkbox" id="terms"> 
+    <label for="terms">I agree to <a href="#" style="color:var(--accent)">Terms & Privacy Policy</a></label>
+  </div>
+  <button class="btn-primary" style="width:100%;justify-content:center;" onclick="handleRegister()">Create Account →</button>
+  <div class="auth-switch">Already have an account? <button onclick="showPage('login')">Sign In</button></div>
+</template>

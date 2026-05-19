@@ -1,0 +1,26 @@
+<!-- PRODUCT CARD COMPONENT -->
+<!-- Usage: This is a template for rendering product cards -->
+<!-- Call: renderProductCard(product) to generate HTML -->
+
+<template id="product-card-template">
+  <div class="product-card" onclick="openProduct(this.dataset.id)">
+    <div class="product-img">
+      <img src="" alt="" style="width:100%;height:200px;object-fit:cover;border-radius:8px;">
+      <span class="product-badge" style="display:none;"></span>
+      <button class="product-wishlist" onclick="toggleWishlist(event, this.closest('.product-card').dataset.id)">🤍</button>
+    </div>
+    <div class="product-info">
+      <div class="product-cat"></div>
+      <div class="product-name"></div>
+      <div class="product-rating">
+        <span class="stars"></span>
+        <span class="rating-count"></span>
+      </div>
+      <div class="product-pricing">
+        <span class="price"></span>
+        <span class="price-old" style="display:none;"></span>
+      </div>
+      <button class="add-to-cart" onclick="addToCart(event, this.closest('.product-card').dataset.id)">+ Add to Cart</button>
+    </div>
+  </div>
+</template>

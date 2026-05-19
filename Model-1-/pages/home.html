@@ -1,0 +1,54 @@
+<!-- HOME PAGE -->
+<div class="page active" id="page-home">
+  <div class="main">
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-content">
+        <div class="hero-badge">New Collection 2025</div>
+        <h1>Discover <em>Premium</em> Products for Every Lifestyle</h1>
+        <p>Shop the finest curated collection of fashion, electronics, home decor and more — delivered to your door.</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="showPage('products')">Shop Now →</button>
+          <button class="btn-outline" onclick="showPage('category')">Browse Categories</button>
+        </div>
+      </div>
+      <div class="hero-visual">🛍</div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">50K+</div><div class="stat-label">Products</div></div>
+        <div class="stat"><div class="stat-num">120K</div><div class="stat-label">Customers</div></div>
+        <div class="stat"><div class="stat-num">4.9★</div><div class="stat-label">Rating</div></div>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="section-header">
+      <div><div class="section-title">Shop by <span>Category</span></div><div class="section-sub">Explore our wide range of product categories</div></div>
+      <button class="view-all" onclick="showPage('category')">View All →</button>
+    </div>
+    <div class="categories-grid" id="home-cats"></div>
+
+    <!-- Featured Products -->
+    <div class="section-header">
+      <div><div class="section-title">Featured <span>Products</span></div><div class="section-sub">Handpicked just for you</div></div>
+      <button class="view-all" onclick="showPage('products')">View All →</button>
+    </div>
+    <div class="products-grid" id="home-products"></div>
+
+    <!-- Banner -->
+    <div class="featured-banner">
+      <div>
+        <h2>Get 20% Off Your First Order 🎉</h2>
+        <p>Use code <strong style="color:var(--accent)">WELCOME20</strong> at checkout. Limited time offer!</p>
+      </div>
+      <button class="btn-primary" onclick="showPage('products')">Shop Now →</button>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="testimonials">
+      <div class="section-header"><div class="section-title">What Customers <span>Say</span></div></div>
+      <div class="testimonials-grid" id="testimonials"></div>
+    </div>
+
+  </div>
+</div>

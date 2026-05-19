@@ -1,0 +1,69 @@
+<!-- PAYMENT PAGE -->
+<div class="page" id="page-payment">
+  <div class="page-hero">
+    <h1>Secure <span>Checkout</span></h1>
+    <p>Complete your purchase safely</p>
+    <div class="breadcrumb">Home <span>›</span> Cart <span>›</span> Payment</div>
+  </div>
+  <div class="main">
+    <div class="payment-grid">
+      <div>
+        <!-- Shipping -->
+        <div class="payment-card">
+          <h3><span class="step-num">1</span> Shipping Address</h3>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">First Name</label><input class="form-input" type="text" placeholder="John" value="Alex"></div>
+            <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" type="text" placeholder="Doe" value="Johnson"></div>
+          </div>
+          <div class="form-group"><label class="form-label">Address</label><input class="form-input" type="text" placeholder="123 Main Street" value="456 Park Avenue"></div>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">City</label><input class="form-input" type="text" placeholder="New York" value="Mumbai"></div>
+            <div class="form-group"><label class="form-label">PIN Code</label><input class="form-input" type="text" placeholder="400001" value="395007"></div>
+          </div>
+          <div class="form-group"><label class="form-label">Phone</label><input class="form-input" type="text" placeholder="+91 9999999999" value="+91 9876543210"></div>
+        </div>
+        <!-- Payment Method -->
+        <div class="payment-card">
+          <h3><span class="step-num">2</span> Payment Method</h3>
+          <div class="payment-methods">
+            <div class="pay-method active" onclick="selectPayment(this,'card')"><div class="icon">💳</div><div class="label">Credit Card</div></div>
+            <div class="pay-method" onclick="selectPayment(this,'upi')"><div class="icon">📱</div><div class="label">UPI</div></div>
+            <div class="pay-method" onclick="selectPayment(this,'netbanking')"><div class="icon">🏦</div><div class="label">Net Banking</div></div>
+            <div class="pay-method" onclick="selectPayment(this,'cod')"><div class="icon">💵</div><div class="label">Cash on Delivery</div></div>
+          </div>
+          <!-- Card details -->
+          <div id="card-details">
+            <div class="card-visual">
+              <div class="card-chip">💳</div>
+              <div class="card-number" id="card-num-preview">•••• •••• •••• ••••</div>
+              <div class="card-info">
+                <span>CARDHOLDER NAME</span>
+                <span id="card-exp-preview">MM/YY</span>
+              </div>
+            </div>
+            <div class="form-group"><label class="form-label">Card Number</label><input class="form-input" type="text" placeholder="1234 5678 9012 3456" maxlength="19" oninput="formatCard(this)"></div>
+            <div class="form-row">
+              <div class="form-group"><label class="form-label">Expiry Date</label><input class="form-input" type="text" placeholder="MM/YY" maxlength="5" oninput="updateExpiry(this)"></div>
+              <div class="form-group"><label class="form-label">CVV</label><input class="form-input" type="password" placeholder="•••" maxlength="3"></div>
+            </div>
+          </div>
+        </div>
+        <button class="btn-primary" style="width:100%;justify-content:center;border-radius:12px;padding:1rem;" onclick="placeOrder()">🔒 Place Order Securely</button>
+      </div>
+      <!-- Summary -->
+      <div>
+        <div class="order-summary">
+          <h3>Order Summary</h3>
+          <div id="payment-summary-items"></div>
+          <div class="summary-row"><span>Subtotal</span><span class="val" id="pay-subtotal">₹0</span></div>
+          <div class="summary-row"><span>Shipping</span><span class="val" style="color:var(--success)">FREE</span></div>
+          <div class="summary-row"><span>Discount</span><span class="val" style="color:var(--danger)">-₹0</span></div>
+          <div class="summary-row total"><span>Total</span><span class="val" id="pay-total">₹0</span></div>
+          <div style="margin-top:1.25rem;padding:1rem;background:rgba(92,184,92,0.08);border:1px solid rgba(92,184,92,0.2);border-radius:10px;font-size:0.8rem;color:var(--success);display:flex;align-items:center;gap:0.5rem;">
+            🔒 Your payment is secured with 256-bit SSL encryption
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

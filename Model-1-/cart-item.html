@@ -1,0 +1,21 @@
+<!-- CART ITEM COMPONENT -->
+<!-- Usage: This is a template for rendering cart items -->
+
+<template id="cart-item-template">
+  <div class="cart-item">
+    <div class="cart-item-img"></div>
+    <div class="cart-item-info">
+      <h4></h4>
+      <p></p>
+    </div>
+    <div class="cart-item-controls">
+      <div class="qty-control">
+        <button class="qty-btn" onclick="updateQty(this.closest('.cart-item'), -1)">−</button>
+        <span class="qty-num"></span>
+        <button class="qty-btn" onclick="updateQty(this.closest('.cart-item'), 1)">+</button>
+      </div>
+      <span class="cart-item-price"></span>
+      <button class="remove-btn" onclick="removeFromCart(this.closest('.cart-item').dataset.id)">✕</button>
+    </div>
+  </div>
+</template>

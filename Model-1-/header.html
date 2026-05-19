@@ -1,0 +1,17 @@
+<!-- HEADER COMPONENT -->
+<header id="site-header">
+  <div class="header-inner">
+    <div class="logo" onclick="showPage('home')">Shop<span>Vibe</span></div>
+    <div class="header-search">
+      <input type="text" placeholder="Search products, brands, categories…" id="search-input">
+      <button onclick="handleSearch()">🔍</button>
+    </div>
+    <div class="header-actions">
+      <button class="nav-btn" onclick="showPage('about')">About</button>
+      <button class="nav-btn" onclick="showPage('contact')">Contact</button>
+      <button class="nav-btn" onclick="showPage('profile')" id="profile-btn" style="display:none">👤 Profile</button>
+      <button class="nav-btn" onclick="showPage('login')" id="login-btn">Sign In</button>
+      <button class="cart-btn" onclick="showPage('cart')">🛒 Cart <span class="cart-count" id="cart-count">0</span></button>
+    </div>
+  </div>
+</header>
